@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.library.controller.BorrowingController"
+      spacing="15">
+
+    <padding>
+        <Insets top="0" right="0" bottom="0" left="0"/>
+    </padding>
+
+    <Label text="📖 Borrow/Return Management" style="-fx-font-size: 24px; -fx-font-weight: bold;"/>
+    <Separator/>
+
+    <HBox spacing="15" alignment="CENTER_LEFT">
+        <Button text="Borrow Book" onAction="#handleBorrow" styleClass="primary-button"/>
+        <Button text="Refresh" onAction="#handleRefresh" styleClass="primary-button"/>
+    </HBox>
+
+    <Label text="Active Borrowings" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+
+    <TableView fx:id="borrowingsTable" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn text="ID" fx:id="colBorrowId" prefWidth="70"/>
+            <TableColumn text="User" fx:id="colUserName" prefWidth="120"/>
+            <TableColumn text="Book" fx:id="colBookTitle" prefWidth="200"/>
+            <TableColumn text="Borrow Date" fx:id="colBorrowDate" prefWidth="100"/>
+            <TableColumn text="Due Date" fx:id="colDueDate" prefWidth="100"/>
+            <TableColumn text="Status" fx:id="colStatus" prefWidth="80"/>
+            <TableColumn text="Fine" fx:id="colFineAmount" prefWidth="80"/>
+            <TableColumn text="Actions" fx:id="colActions" prefWidth="80"/>
+        </columns>
+    </TableView>
+</VBox>

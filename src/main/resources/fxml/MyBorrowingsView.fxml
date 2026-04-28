@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.library.controller.MyBorrowingsController"
+      spacing="15">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="📖 My Borrowed Books" style="-fx-font-size: 28px; -fx-font-weight: bold;"/>
+
+    <TableView fx:id="borrowingsTable" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn text="Book Title" fx:id="colTitle" prefWidth="250"/>
+            <TableColumn text="Borrow Date" fx:id="colBorrowDate" prefWidth="120"/>
+            <TableColumn text="Due Date" fx:id="colDueDate" prefWidth="120"/>
+            <TableColumn text="Status" fx:id="colStatus" prefWidth="100"/>
+            <TableColumn text="Fine" fx:id="colFine" prefWidth="80"/>
+        </columns>
+    </TableView>
+</VBox>

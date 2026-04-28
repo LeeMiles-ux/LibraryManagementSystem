@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.library.controller.ReportsController"
+      spacing="15">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="📊 Reports" style="-fx-font-size: 24px; -fx-font-weight: bold;"/>
+    <Separator/>
+
+    <Label text="Generate Reports" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+
+    <VBox spacing="10">
+        <Button text="Book Inventory Report" onAction="#generateBookReport" styleClass="primary-button" maxWidth="300"/>
+        <Button text="Borrowing History Report" onAction="#generateBorrowingReport" styleClass="primary-button" maxWidth="300"/>
+        <Button text="Overdue Books Report" onAction="#generateOverdueReport" styleClass="primary-button" maxWidth="300"/>
+        <Button text="User Activity Report" onAction="#generateUserReport" styleClass="primary-button" maxWidth="300"/>
+    </VBox>
+
+    <Separator/>
+
+    <Label text="Filter Options" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="From Date:"/>
+        <DatePicker fx:id="fromDatePicker"/>
+        <Label text="To Date:"/>
+        <DatePicker fx:id="toDatePicker"/>
+        <Button text="Apply Filter" onAction="#applyFilter" styleClass="primary-button"/>
+    </HBox>
+</VBox>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.library.controller.CartController"
+      spacing="20">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="🛒 My Borrowing Cart" style="-fx-font-size: 28px; -fx-font-weight: bold;"/>
+
+    <TableView fx:id="cartTable" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn text="Title" fx:id="colTitle" prefWidth="250"/>
+            <TableColumn text="Author" fx:id="colAuthor" prefWidth="150"/>
+            <TableColumn text="Quantity" fx:id="colQuantity" prefWidth="100"/>
+            <TableColumn text="Actions" fx:id="colActions" prefWidth="100"/>
+        </columns>
+    </TableView>
+
+    <HBox alignment="CENTER_RIGHT" spacing="15">
+        <Label text="Total Books:" style="-fx-font-weight: bold;"/>
+        <Label fx:id="totalLabel" text="0" style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #3498db;"/>
+        <Button text="Clear Cart" onAction="#handleClearCart" styleClass="danger-button"/>
+        <Button text="Confirm Borrowing" onAction="#handleCheckout" styleClass="success-button"/>
+    </HBox>
+</VBox>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.library.controller.SettingsController"
+      spacing="15">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="⚙️ Settings" style="-fx-font-size: 24px; -fx-font-weight: bold;"/>
+    <Separator/>
+
+    <Label text="Fine Settings" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+    <GridPane hgap="10" vgap="10">
+        <Label text="Fine per day (KES):" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+        <TextField fx:id="finePerDayField" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+
+        <Label text="Max fine amount (KES):" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+        <TextField fx:id="maxFineField" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+
+        <Label text="Grace period (days):" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+        <TextField fx:id="gracePeriodField" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+    </GridPane>
+    <Button text="Save Fine Settings" onAction="#saveFineSettings" styleClass="primary-button"/>
+
+    <Separator/>
+
+    <Label text="Change Password" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+    <GridPane hgap="10" vgap="10">
+        <Label text="Current Password:" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+        <PasswordField fx:id="currentPasswordField" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+
+        <Label text="New Password:" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+        <PasswordField fx:id="newPasswordField" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+
+        <Label text="Confirm Password:" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+        <PasswordField fx:id="confirmPasswordField" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+    </GridPane>
+    <Button text="Change Password" onAction="#changePassword" styleClass="primary-button"/>
+</VBox>

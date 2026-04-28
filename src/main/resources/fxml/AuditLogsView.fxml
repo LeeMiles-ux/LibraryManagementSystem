@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.library.controller.AuditLogsController"
+      spacing="15">
+
+    <padding>
+        <Insets top="0" right="0" bottom="0" left="0"/>
+    </padding>
+
+    <HBox alignment="CENTER_LEFT" spacing="15">
+        <Label text="📋 Audit Logs" style="-fx-font-size: 24px; -fx-font-weight: bold;"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Button text="Refresh" onAction="#handleRefresh" styleClass="primary-button"/>
+    </HBox>
+
+    <TableView fx:id="logsTable" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn text="ID" fx:id="colLogId" prefWidth="60"/>
+            <TableColumn text="User" fx:id="colUserName" prefWidth="120"/>
+            <TableColumn text="Action" fx:id="colActionType" prefWidth="120"/>
+            <TableColumn text="Description" fx:id="colDescription" prefWidth="300"/>
+            <TableColumn text="Entity" fx:id="colAffectedEntity" prefWidth="100"/>
+            <TableColumn text="Timestamp" fx:id="colTimestamp" prefWidth="150"/>
+        </columns>
+    </TableView>
+</VBox>

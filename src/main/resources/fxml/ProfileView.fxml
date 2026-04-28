@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+
+<ScrollPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.library.controller.ProfileController"
+            fitToWidth="true"
+            style="-fx-background: transparent; -fx-background-color: transparent;">
+
+    <VBox spacing="25" alignment="TOP_CENTER" style="-fx-background-color: transparent;">
+        <padding>
+            <Insets top="20" right="30" bottom="30" left="30"/>
+        </padding>
+
+        <!-- Header -->
+        <HBox alignment="CENTER_LEFT" spacing="15">
+            <Label text="👤 My Profile" style="-fx-font-size: 28px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;"/>
+            <Label text="Manage your account" style="-fx-font-size: 14px; -fx-text-fill: #7f8c8d;"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Button text="Edit Profile" onAction="#toggleEditMode" styleClass="primary-button"/>
+        </HBox>
+
+        <!-- Main Profile Card -->
+        <VBox spacing="20" styleClass="stat-card" style="-fx-background-color: white; -fx-background-radius: 20; -fx-padding: 25;">
+
+            <!-- Profile Header with Avatar -->
+            <HBox spacing="20" alignment="CENTER_LEFT">
+                <!-- Avatar / Profile Picture -->
+                <StackPane style="-fx-background-color: #3498db; -fx-background-radius: 50; -fx-padding: 15;">
+                    <Label fx:id="avatarLabel" text="👤" style="-fx-font-size: 48px;"/>
+                </StackPane>
+                <VBox spacing="5">
+                    <Label fx:id="fullNameLabel" style="-fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;"/>
+                    <Label fx:id="roleLabel" style="-fx-font-size: 14px; -fx-text-fill: #3498db; -fx-font-weight: bold;"/>
+                    <Label fx:id="memberSinceLabel" style="-fx-font-size: 12px; -fx-text-fill: #95a5a6;"/>
+                </VBox>
+            </HBox>
+
+            <Separator/>
+
+            <!-- Personal Information Section -->
+            <Label text="Personal Information" style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;"/>
+
+            <GridPane hgap="20" vgap="15">
+                <!-- Username -->
+                <Label text="Username:" GridPane.columnIndex="0" GridPane.rowIndex="0" style="-fx-font-weight: bold;"/>
+                <Label fx:id="usernameLabel" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+                <TextField fx:id="usernameField" visible="false" managed="false" GridPane.columnIndex="1" GridPane.rowIndex="0" styleClass="form-field"/>
+
+                <!-- Email -->
+                <Label text="Email:" GridPane.columnIndex="0" GridPane.rowIndex="1" style="-fx-font-weight: bold;"/>
+                <Label fx:id="emailLabel" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+                <TextField fx:id="emailField" visible="false" managed="false" GridPane.columnIndex="1" GridPane.rowIndex="1" styleClass="form-field"/>
+
+                <!-- Phone -->
+                <Label text="Phone:" GridPane.columnIndex="0" GridPane.rowIndex="2" style="-fx-font-weight: bold;"/>
+                <Label fx:id="phoneLabel" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+                <TextField fx:id="phoneField" visible="false" managed="false" GridPane.columnIndex="1" GridPane.rowIndex="2" styleClass="form-field"/>
+
+                <!-- Address -->
+                <Label text="Address:" GridPane.columnIndex="0" GridPane.rowIndex="3" style="-fx-font-weight: bold;"/>
+                <Label fx:id="addressLabel" GridPane.columnIndex="1" GridPane.rowIndex="3"/>
+                <TextArea fx:id="addressArea" visible="false" managed="false" prefRowCount="2" GridPane.columnIndex="1" GridPane.rowIndex="3" styleClass="form-field"/>
+            </GridPane>
+
+            <!-- Edit Mode Buttons -->
+            <HBox spacing="15" alignment="CENTER_RIGHT" fx:id="editButtons" visible="false" managed="false">
+                <Button text="Save Changes" onAction="#saveProfile" styleClass="success-button"/>
+                <Button text="Cancel" onAction="#cancelEdit" styleClass="danger-button"/>
+            </HBox>
+        </VBox>
+
+        <!-- Library Statistics Card -->
+        <HBox spacing="20">
+            <VBox spacing="10" styleClass="stat-card" HBox.hgrow="ALWAYS">
+                <Label text="📚" style="-fx-font-size: 32px;"/>
+                <Label text="Books Borrowed" style="-fx-font-size: 12px; -fx-text-fill: #7f8c8d;"/>
+                <Label fx:id="booksBorrowedLabel" text="0" style="-fx-font-size: 28px; -fx-font-weight: bold; -fx-text-fill: #3498db;"/>
+            </VBox>
+            <VBox spacing="10" styleClass="stat-card" HBox.hgrow="ALWAYS">
+                <Label text="⚠️" style="-fx-font-size: 32px;"/>
+                <Label text="Outstanding Fines" style="-fx-font-size: 12px; -fx-text-fill: #7f8c8d;"/>
+                <Label fx:id="finesLabel" text="KES 0.00" style="-fx-font-size: 28px; -fx-font-weight: bold; -fx-text-fill: #e74c3c;"/>
+            </VBox>
+            <VBox spacing="10" styleClass="stat-card" HBox.hgrow="ALWAYS">
+                <Label text="📖" style="-fx-font-size: 32px;"/>
+                <Label text="Currently Borrowed" style="-fx-font-size: 12px; -fx-text-fill: #7f8c8d;"/>
+                <Label fx:id="currentlyBorrowedLabel" text="0" style="-fx-font-size: 28px; -fx-font-weight: bold; -fx-text-fill: #2ecc71;"/>
+            </VBox>
+        </HBox>
+
+        <!-- Change Password Section -->
+        <VBox spacing="15" styleClass="stat-card" style="-fx-background-color: white; -fx-background-radius: 20; -fx-padding: 20;">
+            <Label text="Change Password" style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;"/>
+            <GridPane hgap="15" vgap="12">
+                <Label text="Current Password:" GridPane.columnIndex="0" GridPane.rowIndex="0" style="-fx-font-weight: bold;"/>
+                <PasswordField fx:id="currentPasswordField" GridPane.columnIndex="1" GridPane.rowIndex="0" styleClass="form-field"/>
+
+                <Label text="New Password:" GridPane.columnIndex="0" GridPane.rowIndex="1" style="-fx-font-weight: bold;"/>
+                <PasswordField fx:id="newPasswordField" GridPane.columnIndex="1" GridPane.rowIndex="1" styleClass="form-field"/>
+
+                <Label text="Confirm Password:" GridPane.columnIndex="0" GridPane.rowIndex="2" style="-fx-font-weight: bold;"/>
+                <PasswordField fx:id="confirmPasswordField" GridPane.columnIndex="1" GridPane.rowIndex="2" styleClass="form-field"/>
+
+                <Label fx:id="passwordMessage" GridPane.columnIndex="1" GridPane.rowIndex="3" style="-fx-text-fill: #e74c3c; -fx-font-size: 12px;"/>
+            </GridPane>
+            <HBox alignment="CENTER_RIGHT">
+                <Button text="Update Password" onAction="#changePassword" styleClass="primary-button"/>
+            </HBox>
+        </VBox>
+    </VBox>
+</ScrollPane>

@@ -1,0 +1,42 @@
+2026-04-21 15:07:24 INFO  DatabaseConnection:28 - Database connection established successfully
+2026-04-21 15:07:24 WARN  UserDAO:70 - Failed login attempt for user: admin
+2026-04-21 15:07:47 WARN  UserDAO:70 - Failed login attempt for user: admin
+2026-04-21 15:14:40 INFO  UserDAO:64 - Temporary bypass login for admin
+2026-04-21 15:14:40 INFO  DatabaseConnection:28 - Database connection established successfully
+2026-04-21 15:14:41 INFO  AuditLogDAO:29 - Audit log created: LOGIN by user 1
+2026-04-21 15:16:24 WARN  UserDAO:90 - Failed login attempt for user: john
+2026-04-21 15:16:55 INFO  UserDAO:64 - Temporary bypass login for admin
+2026-04-21 15:16:55 INFO  AuditLogDAO:29 - Audit log created: LOGIN by user 1
+2026-04-21 15:17:50 INFO  UserDAO:40 - User registered: Lewis
+2026-04-21 15:18:23 INFO  UserDAO:86 - User logged in: Lewis
+2026-04-21 15:18:23 INFO  AuditLogDAO:29 - Audit log created: LOGIN by user 3
+2026-04-21 15:19:00 INFO  BookDAO:167 - Book updated: Clean Code
+2026-04-21 15:19:00 INFO  AuditLogDAO:29 - Audit log created: UPDATE_BOOK by user 3
+2026-04-21 15:20:30 INFO  BookDAO:167 - Book updated: Clean Code
+2026-04-21 15:20:30 INFO  AuditLogDAO:29 - Audit log created: UPDATE_BOOK by user 3
+2026-04-21 15:32:06 INFO  DatabaseConnection:28 - Database connection established successfully
+2026-04-21 15:32:06 INFO  UserDAO:86 - User logged in: Lewis
+2026-04-21 15:32:06 INFO  AuditLogDAO:29 - Audit log created: LOGIN by user 3
+2026-04-21 15:33:36 INFO  UserDAO:40 - User registered: Administrator
+2026-04-21 15:36:47 INFO  DatabaseConnection:28 - Database connection established successfully
+2026-04-21 15:36:48 INFO  UserDAO:86 - User logged in: Administrator
+2026-04-21 15:37:12 ERROR ReportGenerator:30 - Report not found: BookListReport
+2026-04-21 15:37:13 INFO  DatabaseConnection:28 - Database connection established successfully
+2026-04-21 15:37:13 ERROR ReportGenerator:30 - Report not found: BookListReport
+2026-04-21 15:37:14 INFO  DatabaseConnection:28 - Database connection established successfully
+2026-04-21 15:37:14 ERROR ReportGenerator:30 - Report not found: BookListReport
+2026-04-21 15:37:14 INFO  DatabaseConnection:28 - Database connection established successfully
+2026-04-21 15:37:14 ERROR ReportGenerator:30 - Report not found: BookListReport
+2026-04-21 15:37:19 INFO  DatabaseConnection:28 - Database connection established successfully
+2026-04-21 15:37:41 INFO  UserDAO:86 - User logged in: Lewis
+2026-04-21 16:03:42 INFO  DatabaseConnection:28 - Database connection established successfully
+2026-04-21 16:03:42 INFO  UserDAO:40 - User registered: Rehema
+2026-04-21 16:03:59 INFO  UserDAO:86 - User logged in: Rehema
+2026-04-21 16:03:59 INFO  AuditLogDAO:29 - Audit log created: LOGIN by user 5
+2026-04-21 16:04:43 INFO  UserDAO:64 - Temporary bypass login for admin
+2026-04-21 16:04:43 INFO  AuditLogDAO:29 - Audit log created: LOGIN by user 1
+2026-04-21 16:19:15 INFO  DatabaseConnection:28 - Database connection established successfully
+2026-04-21 16:19:15 INFO  UserDAO:86 - User logged in: Rehema
+2026-04-21 16:19:15 INFO  AuditLogDAO:29 - Audit log created: LOGIN by user 5
+2026-04-21 16:19:51 INFO  UserDAO:86 - User logged in: Lewis
+2026-04-21 16:19:51 INFO  AuditLogDAO:29 - Audit log created: LOGIN by user 3

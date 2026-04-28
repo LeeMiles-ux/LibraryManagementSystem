@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.library.controller.UsersController"
+      spacing="15">
+
+    <padding>
+        <Insets top="0" right="0" bottom="0" left="0"/>
+    </padding>
+
+    <HBox alignment="CENTER_LEFT" spacing="15">
+        <Label text="👥 User Management" style="-fx-font-size: 24px; -fx-font-weight: bold;"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Button text="+ Add User" onAction="#handleAddUser" styleClass="primary-button"/>
+        <Button text="Refresh" onAction="#handleRefresh" styleClass="primary-button"/>
+    </HBox>
+
+    <TableView fx:id="usersTable" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn text="ID" fx:id="colUserId" prefWidth="60"/>
+            <TableColumn text="Username" fx:id="colUsername" prefWidth="120"/>
+            <TableColumn text="Full Name" fx:id="colFullName" prefWidth="150"/>
+            <TableColumn text="Email" fx:id="colEmail" prefWidth="180"/>
+            <TableColumn text="Role" fx:id="colRole" prefWidth="100"/>
+            <TableColumn text="Status" fx:id="colStatus" prefWidth="80"/>
+            <TableColumn text="Actions" fx:id="colActions" prefWidth="100"/>
+        </columns>
+    </TableView>
+</VBox>

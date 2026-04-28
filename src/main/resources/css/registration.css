@@ -1,0 +1,86 @@
+/* Modern Registration Form CSS */
+
+.registration-card {
+    -fx-background-color: white;
+    -fx-background-radius: 30;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 30, 0, 0, 15);
+    -fx-max-width: 550;
+    -fx-pref-width: 550;
+}
+
+.form-title {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+    -fx-font-family: 'Segoe UI';
+}
+
+.form-label {
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+    -fx-font-size: 13px;
+}
+
+.form-field {
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-padding: 10 15;
+    -fx-border-color: #e0e0e0;
+    -fx-border-width: 1.5;
+    -fx-background-color: white;
+    -fx-font-size: 13px;
+    -fx-pref-width: 250;
+}
+
+.form-field:focused {
+    -fx-border-color: #3498db;
+    -fx-effect: dropshadow(gaussian, #3498db40, 8, 0, 0, 0);
+}
+
+.error-label {
+    -fx-text-fill: #e74c3c;
+    -fx-font-size: 11px;
+    -fx-wrap-text: true;
+    -fx-pref-width: 150;
+}
+
+.strength-label {
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.register-button {
+    -fx-background-color: linear-gradient(to right, #27ae60, #2ecc71);
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 50;
+    -fx-padding: 12 35;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, #27ae6080, 10, 0, 0, 2);
+}
+
+.register-button:hover {
+    -fx-background-color: linear-gradient(to right, #2ecc71, #27ae60);
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+.cancel-button {
+    -fx-background-color: #95a5a6;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 50;
+    -fx-padding: 12 35;
+    -fx-cursor: hand;
+}
+
+.cancel-button:hover {
+    -fx-background-color: #7f8c8d;
+}
+
+/* Password strength meter colors */
+.strength-weak { -fx-accent: #e74c3c; }
+.strength-medium { -fx-accent: #f39c12; }
+.strength-strong { -fx-accent: #27ae60; }

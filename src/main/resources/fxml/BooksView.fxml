@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.library.controller.BooksController"
+      spacing="15">
+
+    <padding>
+        <Insets top="0" right="0" bottom="0" left="0"/>
+    </padding>
+
+    <HBox alignment="CENTER_LEFT" spacing="15">
+        <Label text="📚 Book Management" style="-fx-font-size: 24px; -fx-font-weight: bold;"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <TextField fx:id="searchField" promptText="Search by title, author or ISBN" styleClass="search-field" prefWidth="250"/>
+        <Button text="Search" onAction="#handleSearch" styleClass="primary-button"/>
+        <Button text="+ Add Book" onAction="#handleAddBook" styleClass="primary-button"/>
+        <Button text="Refresh" onAction="#handleRefresh" styleClass="primary-button"/>
+    </HBox>
+
+    <TableView fx:id="booksTable" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn text="ID" fx:id="colBookId" prefWidth="60"/>
+            <TableColumn text="ISBN" fx:id="colIsbn" prefWidth="120"/>
+            <TableColumn text="Title" fx:id="colTitle" prefWidth="250"/>
+            <TableColumn text="Author" fx:id="colAuthor" prefWidth="150"/>
+            <TableColumn text="Genre" fx:id="colGenre" prefWidth="100"/>
+            <TableColumn text="Total" fx:id="colTotalCopies" prefWidth="70"/>
+            <TableColumn text="Available" fx:id="colAvailableCopies" prefWidth="80"/>
+            <TableColumn text="Status" fx:id="colStatus" prefWidth="100"/>
+            <TableColumn text="Actions" fx:id="colActions" prefWidth="120"/>
+        </columns>
+    </TableView>
+</VBox>

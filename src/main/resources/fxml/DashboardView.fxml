@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.library.controller.DashboardController"
+            stylesheets="@../css/styles.css">
+
+    <!-- Top Bar -->
+    <top>
+        <HBox styleClass="top-bar" alignment="CENTER_RIGHT" spacing="15">
+            <padding>
+                <Insets top="10" right="20" bottom="10" left="20"/>
+            </padding>
+            <Label fx:id="userNameLabel" text="Welcome, User"/>
+            <Button text="Logout" onAction="#handleLogout" styleClass="danger-button"/>
+        </HBox>
+    </top>
+
+    <!-- Left Sidebar (Dynamic Menu) -->
+    <left>
+        <VBox fx:id="sidebarMenu" styleClass="sidebar" spacing="5" prefWidth="220">
+            <padding>
+                <Insets top="20" right="10" bottom="20" left="10"/>
+            </padding>
+
+            <!-- Logo at top -->
+            <ImageView fx:id="sidebarLogo" fitHeight="50" fitWidth="180" preserveRatio="true">
+                <VBox.margin>
+                    <Insets bottom="20"/>
+                </VBox.margin>
+            </ImageView>
+
+            <!-- All menu buttons will be added dynamically by the controller -->
+            <!-- No static buttons here to avoid missing method errors -->
+        </VBox>
+    </left>
+
+    <!-- Center Content Area -->
+    <center>
+        <StackPane fx:id="contentArea" styleClass="content-area">
+            <padding>
+                <Insets top="20" right="20" bottom="20" left="20"/>
+            </padding>
+        </StackPane>
+    </center>
+</BorderPane>

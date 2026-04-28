@@ -1,0 +1,342 @@
+/* Modern Library Management System CSS - Premium Dashboard Design */
+
+.root {
+    -fx-font-family: 'Segoe UI', 'Poppins', 'Roboto', sans-serif;
+    -fx-base: #f0f2f5;
+}
+
+/* ==================== LOGIN BACKGROUND ==================== */
+.login-pane {
+    -fx-background-image: url('../images/library_front.jpg');
+    -fx-background-size: cover;
+    -fx-background-position: center;
+    -fx-background-repeat: no-repeat;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 20, 0, 0, 0);
+}
+
+/* ==================== LOGIN SCREEN TEXT STYLES ==================== */
+.login-card .label {
+    -fx-text-fill: white;
+}
+
+.login-title {
+    -fx-text-fill: white;
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+}
+
+.login-field {
+    -fx-text-fill: #333;
+    -fx-prompt-text-fill: #888;
+    -fx-background-radius: 50;
+    -fx-border-radius: 50;
+    -fx-padding: 12 20;
+    -fx-border-color: #e0e0e0;
+    -fx-border-width: 1.5;
+    -fx-background-color: white;
+    -fx-font-size: 14px;
+}
+
+.login-field:focused {
+    -fx-border-color: #3498db;
+    -fx-effect: dropshadow(gaussian, #3498db40, 8, 0, 0, 0);
+    -fx-text-fill: #000;
+}
+
+.login-button {
+    -fx-background-color: linear-gradient(to right, #3498db, #2980b9);
+    -fx-text-fill: white;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 50;
+    -fx-padding: 12 30;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, #2980b980, 10, 0, 0, 2);
+}
+
+.login-button:hover {
+    -fx-background-color: linear-gradient(to right, #2980b9, #1c6ea4);
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+.hyperlink {
+    -fx-text-fill: #ffdd57;
+}
+
+.hyperlink:hover {
+    -fx-text-fill: #ffaa00;
+}
+
+#errorLabel {
+    -fx-text-fill: #ff6b6b;
+    -fx-font-weight: bold;
+}
+
+/* ==================== DASHBOARD BACKGROUND ==================== */
+.dashboard-bg {
+    -fx-background-image: url('../images/dashboard_bg.jpg');
+    -fx-background-size: cover;
+    -fx-background-position: center;
+    -fx-background-repeat: no-repeat;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 10, 0, 0, 0);
+}
+
+/* ==================== SIDEBAR ==================== */
+.sidebar {
+    -fx-background-color: linear-gradient(to bottom, #1e2a3a, #0f1724);
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.4), 15, 0, 3, 0);
+}
+
+.sidebar-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #e2e8f0;
+    -fx-font-size: 14px;
+    -fx-padding: 12 20;
+    -fx-alignment: center-left;
+    -fx-graphic-text-gap: 12;
+    -fx-cursor: hand;
+    -fx-background-radius: 12;
+    -fx-transition: all 0.2s ease-in-out;
+}
+
+.sidebar-button:hover {
+    -fx-background-color: #2d3e50;
+    -fx-text-fill: white;
+    -fx-translate-x: 5px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 5, 0, 2, 0);
+}
+
+.sidebar-button:pressed {
+    -fx-background-color: #1abc9c;
+    -fx-translate-x: 2px;
+}
+
+/* ==================== TOP BAR ==================== */
+.top-bar {
+    -fx-background-color: white;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 8, 0, 0, 2);
+    -fx-background-radius: 0 0 15 15;
+}
+
+/* ==================== STAT CARDS (ANIMATED) ==================== */
+.stat-card {
+    -fx-background-color: white;
+    -fx-background-radius: 20;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.12), 15, 0, 0, 5);
+    -fx-padding: 20;
+    -fx-transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    -fx-cursor: hand;
+}
+
+.stat-card:hover {
+    -fx-translate-y: -8px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 25, 0, 0, 10);
+    -fx-background-color: #f8fafc;
+}
+
+.stat-number {
+    -fx-font-size: 36px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+    -fx-font-family: 'Poppins';
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.05), 2, 0, 1, 1);
+}
+
+.stat-label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #7f8c8d;
+    -fx-font-weight: 600;
+}
+
+.stat-icon {
+    -fx-font-size: 48px;
+}
+
+/* ==================== CHARTS & TABLES ==================== */
+.chart {
+    -fx-background-color: white;
+    -fx-background-radius: 15;
+    -fx-padding: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.05), 8, 0, 0, 2);
+}
+
+.chart-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+}
+
+.chart-legend {
+    -fx-background-color: transparent;
+}
+
+.default-color0.chart-bar { -fx-bar-fill: #3498db; }
+.default-color1.chart-bar { -fx-bar-fill: #2ecc71; }
+.default-color2.chart-bar { -fx-bar-fill: #e74c3c; }
+
+.table-view {
+    -fx-background-color: white;
+    -fx-background-radius: 16;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.05), 8, 0, 0, 2);
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #3498db;
+    -fx-background-radius: 16 16 0 0;
+}
+
+.table-view .column-header, .table-view .filler {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+/* ==================== BUTTONS ==================== */
+.primary-button {
+    -fx-background-color: linear-gradient(to right, #3498db, #2980b9);
+    -fx-text-fill: white;
+    -fx-background-radius: 25;
+    -fx-padding: 10 25;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, #3498db60, 8, 0, 0, 2);
+    -fx-transition: all 0.2s;
+}
+
+.primary-button:hover {
+    -fx-background-color: linear-gradient(to right, #2980b9, #1c6ea4);
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+.danger-button {
+    -fx-background-color: #e74c3c;
+    -fx-text-fill: white;
+    -fx-background-radius: 25;
+    -fx-padding: 8 20;
+    -fx-cursor: hand;
+}
+
+.danger-button:hover {
+    -fx-background-color: #c0392b;
+}
+
+.success-button {
+    -fx-background-color: #27ae60;
+    -fx-text-fill: white;
+    -fx-background-radius: 25;
+    -fx-padding: 8 20;
+    -fx-cursor: hand;
+}
+
+.success-button:hover {
+    -fx-background-color: #229954;
+}
+
+/* ==================== LOADING SPINNER ==================== */
+.progress-indicator {
+    -fx-progress-color: #3498db;
+    -fx-scale-x: 0.8;
+    -fx-scale-y: 0.8;
+}
+
+/* ==================== PROFILE PAGE STYLES ==================== */
+.profile-section {
+    -fx-background-color: white;
+    -fx-background-radius: 20;
+    -fx-padding: 20;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0, 0, 2);
+}
+
+.profile-label {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+}
+
+.profile-value {
+    -fx-font-size: 14px;
+    -fx-text-fill: #34495e;
+    -fx-font-weight: normal;
+}
+
+.profile-value-editable {
+    -fx-font-size: 14px;
+    -fx-text-fill: #2c3e50;
+    -fx-background-color: #f8f9fa;
+    -fx-border-color: #dcdde1;
+    -fx-border-radius: 8;
+    -fx-padding: 5 10;
+}
+
+.section-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+    -fx-padding: 0 0 10 0;
+}
+
+.stat-card-profile {
+    -fx-background-color: white;
+    -fx-background-radius: 15;
+    -fx-padding: 15;
+    -fx-alignment: CENTER;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 8, 0, 0, 2);
+}
+
+.stat-number-profile {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #3498db;
+}
+
+.stat-label-profile {
+    -fx-font-size: 12px;
+    -fx-text-fill: #7f8c8d;
+    -fx-font-weight: 600;
+}
+
+.avatar-label {
+    -fx-font-size: 48px;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.password-message {
+    -fx-text-fill: #e74c3c;
+    -fx-font-size: 12px;
+    -fx-font-weight: normal;
+}
+/* ==================== PROFILE PAGE TEXT FIXES ==================== */
+/* Force dark text on white background for profile page */
+.scroll-pane .label,
+.scroll-pane .text,
+.scroll-pane .button .text,
+.stat-card .label,
+.stat-card .text,
+.stat-card-profile .label,
+.stat-card-profile .text {
+    -fx-text-fill: #2c3e50 !important;
+}
+
+.stat-card-profile .stat-number-profile {
+    -fx-text-fill: #3498db !important;
+}
+
+.stat-card-profile .stat-label-profile {
+    -fx-text-fill: #7f8c8d !important;
+}
+
+.profile-value {
+    -fx-text-fill: #34495e !important;
+}
+
+.section-title {
+    -fx-text-fill: #2c3e50 !important;
+}
+
+#fullNameLabel, #roleLabel, #memberSinceLabel,
+#usernameLabel, #emailLabel, #phoneLabel, #addressLabel {
+    -fx-text-fill: #2c3e50 !important;
+}

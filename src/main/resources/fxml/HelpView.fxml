@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Text?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.library.controller.HelpController"
+      spacing="15">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="📖 Help & Documentation" style="-fx-font-size: 24px; -fx-font-weight: bold;"/>
+    <Separator/>
+
+    <Label text="Quick Guide" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+
+    <VBox spacing="10">
+        <Text wrappingWidth="500">• <b>Login:</b> Use your registered username and password to access the system.</Text>
+        <Text wrappingWidth="500">• <b>Books Management:</b> Add, edit, search, and delete books from the inventory.</Text>
+        <Text wrappingWidth="500">• <b>Borrow/Return:</b> Process book borrowing and returns with automatic fine calculation.</Text>
+        <Text wrappingWidth="500">• <b>Reports:</b> Generate PDF reports for books, borrowings, and fines.</Text>
+        <Text wrappingWidth="500">• <b>Audit Logs:</b> Track all system activities for security purposes.</Text>
+    </VBox>
+
+    <Separator/>
+
+    <Label text="Contact Support" style="-fx-font-size: 14px; -fx-font-weight: bold;"/>
+    <Label text="Email: support@librarysystem.com"/>
+    <Label text="Phone: +1 (555) 123-4567"/>
+
+    <Region VBox.vgrow="ALWAYS"/>
+    <Button text="Close" onAction="#handleClose" styleClass="primary-button"/>
+</VBox>

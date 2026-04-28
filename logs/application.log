@@ -1,0 +1,94 @@
+2026-04-22 10:21:25 INFO  UserDAO:64 - Temporary bypass login for admin
+2026-04-22 10:21:26 INFO  DatabaseConnection:28 - Database connection established successfully
+2026-04-22 10:21:26 INFO  AuditLogDAO:29 - Audit log created: LOGIN by user 1
+2026-04-22 10:30:03 INFO  UserDAO:64 - Temporary bypass login for admin
+2026-04-22 10:30:04 INFO  DatabaseConnection:28 - Database connection established successfully
+2026-04-22 10:30:04 INFO  AuditLogDAO:29 - Audit log created: LOGIN by user 1
+2026-04-22 10:31:06 INFO  UserDAO:86 - User logged in: Rehema
+2026-04-22 10:31:06 INFO  AuditLogDAO:29 - Audit log created: LOGIN by user 5
+2026-04-22 10:31:27 INFO  BookDAO:167 - Book updated: Artificial Intelligence
+2026-04-22 10:31:27 INFO  AuditLogDAO:29 - Audit log created: UPDATE_BOOK by user 5
+2026-04-22 10:52:55 INFO  DatabaseConnection:28 - Database connection established successfully
+2026-04-22 10:52:56 INFO  UserDAO:86 - User logged in: Rehema
+2026-04-22 10:52:56 INFO  AuditLogDAO:29 - Audit log created: LOGIN by user 5
+2026-04-22 11:03:04 INFO  DatabaseConnection:28 - Database connection established successfully
+2026-04-22 11:03:05 INFO  UserDAO:86 - User logged in: Rehema
+2026-04-22 11:03:05 INFO  AuditLogDAO:29 - Audit log created: LOGIN by user 5
+2026-04-22 11:09:39 INFO  DatabaseConnection:28 - Database connection established successfully
+2026-04-22 11:09:39 INFO  UserDAO:86 - User logged in: Rehema
+2026-04-22 11:09:39 INFO  AuditLogDAO:29 - Audit log created: LOGIN by user 5
+2026-04-22 11:10:09 INFO  BorrowingDAO:72 - Book borrowed: User 5, Book 15
+2026-04-22 11:10:09 INFO  BorrowingDAO:72 - Book borrowed: User 5, Book 13
+2026-04-22 11:10:10 INFO  BorrowingDAO:72 - Book borrowed: User 5, Book 4
+2026-04-22 11:10:10 INFO  BorrowingDAO:72 - Book borrowed: User 5, Book 8
+2026-04-22 11:11:18 INFO  UserDAO:64 - Temporary bypass login for admin
+2026-04-22 11:11:18 INFO  AuditLogDAO:29 - Audit log created: LOGIN by user 1
+2026-04-22 11:12:47 ERROR ReportGenerator:30 - Report not found: BookListReport
+2026-04-22 11:12:48 INFO  DatabaseConnection:28 - Database connection established successfully
+2026-04-22 11:12:48 ERROR ReportGenerator:30 - Report not found: BookListReport
+2026-04-22 11:12:57 INFO  DatabaseConnection:28 - Database connection established successfully
+2026-04-22 11:31:49 INFO  UserDAO:64 - Temporary bypass login for admin
+2026-04-22 11:31:49 INFO  DatabaseConnection:28 - Database connection established successfully
+2026-04-22 11:31:49 INFO  AuditLogDAO:29 - Audit log created: LOGIN by user 1
+2026-04-22 11:31:56 ERROR ReportGenerator:67 - JasperReports error: org.xml.sax.SAXParseException; lineNumber: 43; columnNumber: 102; cvc-complex-type.3.2.2: Attribute 'backgroundColor' is not allowed to appear in element 'reportElement'.
+2026-04-22 11:31:57 INFO  DatabaseConnection:28 - Database connection established successfully
+2026-04-22 11:31:57 ERROR ReportGenerator:67 - JasperReports error: org.xml.sax.SAXParseException; lineNumber: 43; columnNumber: 102; cvc-complex-type.3.2.2: Attribute 'backgroundColor' is not allowed to appear in element 'reportElement'.
+2026-04-22 11:31:58 INFO  DatabaseConnection:28 - Database connection established successfully
+2026-04-22 11:31:58 ERROR ReportGenerator:67 - JasperReports error: org.xml.sax.SAXParseException; lineNumber: 43; columnNumber: 102; cvc-complex-type.3.2.2: Attribute 'backgroundColor' is not allowed to appear in element 'reportElement'.
+2026-04-22 11:32:02 INFO  DatabaseConnection:28 - Database connection established successfully
+2026-04-22 11:32:02 ERROR ReportGenerator:67 - JasperReports error: org.xml.sax.SAXParseException; lineNumber: 45; columnNumber: 102; cvc-complex-type.3.2.2: Attribute 'backgroundColor' is not allowed to appear in element 'reportElement'.
+2026-04-22 11:32:02 INFO  DatabaseConnection:28 - Database connection established successfully
+2026-04-22 11:32:03 ERROR ReportGenerator:67 - JasperReports error: org.xml.sax.SAXParseException; lineNumber: 45; columnNumber: 102; cvc-complex-type.3.2.2: Attribute 'backgroundColor' is not allowed to appear in element 'reportElement'.
+2026-04-22 11:32:05 INFO  DatabaseConnection:28 - Database connection established successfully
+2026-04-22 11:32:05 ERROR ReportGenerator:67 - JasperReports error: org.xml.sax.SAXParseException; lineNumber: 40; columnNumber: 102; cvc-complex-type.3.2.2: Attribute 'backgroundColor' is not allowed to appear in element 'reportElement'.
+2026-04-22 11:32:05 INFO  DatabaseConnection:28 - Database connection established successfully
+2026-04-22 11:32:06 ERROR ReportGenerator:67 - JasperReports error: org.xml.sax.SAXParseException; lineNumber: 40; columnNumber: 102; cvc-complex-type.3.2.2: Attribute 'backgroundColor' is not allowed to appear in element 'reportElement'.
+2026-04-22 11:32:08 INFO  DatabaseConnection:28 - Database connection established successfully
+2026-04-22 11:32:08 ERROR ReportGenerator:67 - JasperReports error: org.xml.sax.SAXParseException; lineNumber: 40; columnNumber: 102; cvc-complex-type.3.2.2: Attribute 'backgroundColor' is not allowed to appear in element 'reportElement'.
+2026-04-22 11:32:08 INFO  DatabaseConnection:28 - Database connection established successfully
+2026-04-22 11:32:08 ERROR ReportGenerator:67 - JasperReports error: org.xml.sax.SAXParseException; lineNumber: 40; columnNumber: 102; cvc-complex-type.3.2.2: Attribute 'backgroundColor' is not allowed to appear in element 'reportElement'.
+2026-04-22 11:33:06 INFO  DatabaseConnection:28 - Database connection established successfully
+2026-04-22 11:47:55 INFO  ImageController:27 - Image storage directory: C:\Users\hp\.libraryapp\covers
+2026-04-22 11:52:38 INFO  ImageController:27 - Image storage directory: C:\Users\hp\.libraryapp\covers
+2026-04-22 11:54:53 INFO  DatabaseConnection:28 - Database connection established successfully
+2026-04-22 11:54:53 INFO  UserDAO:40 - User registered: Hobis
+2026-04-22 11:55:08 INFO  UserDAO:86 - User logged in: hobis
+2026-04-22 11:55:08 INFO  AuditLogDAO:29 - Audit log created: LOGIN by user 6
+2026-04-22 12:03:06 INFO  ImageController:27 - Image storage directory: C:\Users\hp\.libraryapp\covers
+2026-04-22 12:03:21 INFO  DatabaseConnection:28 - Database connection established successfully
+2026-04-22 12:03:21 INFO  UserDAO:86 - User logged in: hobis
+2026-04-22 12:03:21 INFO  AuditLogDAO:29 - Audit log created: LOGIN by user 6
+2026-04-22 12:12:17 INFO  ImageController:27 - Image storage directory: C:\Users\hp\.libraryapp\covers
+2026-04-22 12:12:54 INFO  UserDAO:64 - Temporary bypass login for admin
+2026-04-22 12:12:54 INFO  DatabaseConnection:28 - Database connection established successfully
+2026-04-22 12:12:55 INFO  AuditLogDAO:29 - Audit log created: LOGIN by user 1
+2026-04-22 12:14:21 INFO  UserDAO:86 - User logged in: rehema
+2026-04-22 12:14:21 INFO  AuditLogDAO:29 - Audit log created: LOGIN by user 5
+2026-04-22 12:29:28 INFO  ImageController:27 - Image storage directory: C:\Users\hp\.libraryapp\covers
+2026-04-22 12:29:46 INFO  DatabaseConnection:28 - Database connection established successfully
+2026-04-22 12:29:47 INFO  UserDAO:86 - User logged in: lewis
+2026-04-22 12:29:47 INFO  AuditLogDAO:29 - Audit log created: LOGIN by user 3
+2026-04-22 12:31:08 INFO  BorrowingDAO:72 - Book borrowed: User 3, Book 136
+2026-04-22 12:31:09 INFO  BorrowingDAO:72 - Book borrowed: User 3, Book 110
+2026-04-22 12:31:09 INFO  BorrowingDAO:72 - Book borrowed: User 3, Book 4
+2026-04-22 12:31:09 INFO  BorrowingDAO:72 - Book borrowed: User 3, Book 116
+2026-04-22 12:31:09 INFO  BorrowingDAO:72 - Book borrowed: User 3, Book 12
+2026-04-22 12:35:33 INFO  ImageController:27 - Image storage directory: C:\Users\hp\.libraryapp\covers
+2026-04-22 12:38:59 INFO  ImageController:27 - Image storage directory: C:\Users\hp\.libraryapp\covers
+2026-04-22 12:40:06 INFO  DatabaseConnection:28 - Database connection established successfully
+2026-04-22 12:40:07 INFO  UserDAO:86 - User logged in: Rehema
+2026-04-22 12:40:07 INFO  AuditLogDAO:29 - Audit log created: LOGIN by user 5
+2026-04-22 12:49:29 INFO  ImageController:27 - Image storage directory: C:\Users\hp\.libraryapp\covers
+2026-04-22 12:49:48 INFO  DatabaseConnection:28 - Database connection established successfully
+2026-04-22 12:49:49 INFO  UserDAO:86 - User logged in: Rehema
+2026-04-22 12:49:49 INFO  AuditLogDAO:29 - Audit log created: LOGIN by user 5
+2026-04-22 12:52:16 INFO  ImageController:27 - Image storage directory: C:\Users\hp\.libraryapp\covers
+2026-04-22 12:52:31 INFO  DatabaseConnection:28 - Database connection established successfully
+2026-04-22 12:52:31 INFO  UserDAO:86 - User logged in: Rehema
+2026-04-22 12:52:31 INFO  AuditLogDAO:29 - Audit log created: LOGIN by user 5
+2026-04-22 12:56:57 INFO  ImageController:27 - Image storage directory: C:\Users\hp\.libraryapp\covers
+2026-04-22 13:02:29 INFO  DatabaseConnection:28 - Database connection established successfully
+2026-04-22 13:02:30 INFO  UserDAO:86 - User logged in: rehema
+2026-04-22 13:02:30 INFO  AuditLogDAO:29 - Audit log created: LOGIN by user 5
+2026-04-22 13:03:08 INFO  UserDAO:64 - Temporary bypass login for admin
+2026-04-22 13:03:08 INFO  AuditLogDAO:29 - Audit log created: LOGIN by user 1

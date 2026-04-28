@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.library.controller.RegistrationController"
+            stylesheets="@../css/registration.css">
+
+    <center>
+        <ScrollPane fitToWidth="true" style="-fx-background: transparent; -fx-background-color: transparent;">
+            <VBox alignment="CENTER" spacing="25" style="-fx-background-color: transparent;">
+                <padding>
+                    <Insets top="40" right="30" bottom="40" left="30"/>
+                </padding>
+
+                <!-- Registration Card -->
+                <VBox alignment="CENTER" spacing="20" styleClass="registration-card">
+                    <effect>
+                        <DropShadow radius="25" offsetX="0" offsetY="5" color="#00000055"/>
+                    </effect>
+                    <padding>
+                        <Insets top="30" right="40" bottom="30" left="40"/>
+                    </padding>
+
+                    <!-- Header -->
+                    <HBox alignment="CENTER" spacing="15">
+                        <Text text="📝" style="-fx-font-size: 32px;"/>
+                        <Label text="Create New Account" styleClass="form-title"/>
+                    </HBox>
+
+                    <Separator prefWidth="300" style="-fx-background-color: #3498db;"/>
+
+                    <!-- Form Fields -->
+                    <GridPane hgap="15" vgap="15" alignment="CENTER">
+                        <!-- Full Name -->
+                        <Label text="Full Name" styleClass="form-label" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+                        <TextField fx:id="fullNameField" promptText="John Doe" styleClass="form-field" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+                        <Label fx:id="fullNameError" styleClass="error-label" GridPane.columnIndex="2" GridPane.rowIndex="0"/>
+
+                        <!-- Username -->
+                        <Label text="Username" styleClass="form-label" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+                        <TextField fx:id="usernameField" promptText="johndoe123" styleClass="form-field" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+                        <Label fx:id="usernameError" styleClass="error-label" GridPane.columnIndex="2" GridPane.rowIndex="1"/>
+
+                        <!-- Email -->
+                        <Label text="Email" styleClass="form-label" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+                        <TextField fx:id="emailField" promptText="john@example.com" styleClass="form-field" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+                        <Label fx:id="emailError" styleClass="error-label" GridPane.columnIndex="2" GridPane.rowIndex="2"/>
+
+                        <!-- Phone -->
+                        <Label text="Phone (optional)" styleClass="form-label" GridPane.columnIndex="0" GridPane.rowIndex="3"/>
+                        <TextField fx:id="phoneField" promptText="+254 700 123456" styleClass="form-field" GridPane.columnIndex="1" GridPane.rowIndex="3"/>
+
+                        <!-- Address -->
+                        <Label text="Address" styleClass="form-label" GridPane.columnIndex="0" GridPane.rowIndex="4"/>
+                        <TextArea fx:id="addressArea" promptText="Your street, city, country" styleClass="form-field" prefRowCount="2" GridPane.columnIndex="1" GridPane.rowIndex="4"/>
+
+                        <!-- Password -->
+                        <Label text="Password" styleClass="form-label" GridPane.columnIndex="0" GridPane.rowIndex="5"/>
+                        <PasswordField fx:id="passwordField" promptText="••••••••" styleClass="form-field" GridPane.columnIndex="1" GridPane.rowIndex="5"/>
+                        <Label fx:id="passwordStrengthLabel" styleClass="strength-label" GridPane.columnIndex="2" GridPane.rowIndex="5"/>
+
+                        <!-- Strength Meter -->
+                        <ProgressBar fx:id="strengthMeter" prefWidth="150" GridPane.columnIndex="1" GridPane.rowIndex="6" style="-fx-accent: #e74c3c;"/>
+
+                        <!-- Confirm Password -->
+                        <Label text="Confirm Password" styleClass="form-label" GridPane.columnIndex="0" GridPane.rowIndex="7"/>
+                        <PasswordField fx:id="confirmField" promptText="••••••••" styleClass="form-field" GridPane.columnIndex="1" GridPane.rowIndex="7"/>
+                        <Label fx:id="matchError" styleClass="error-label" GridPane.columnIndex="2" GridPane.rowIndex="7"/>
+                    </GridPane>
+
+                    <Separator/>
+
+                    <!-- Buttons -->
+                    <HBox alignment="CENTER" spacing="20">
+                        <Button text="REGISTER" onAction="#handleRegister" styleClass="register-button"/>
+                        <Button text="CANCEL" onAction="#handleCancel" styleClass="cancel-button"/>
+                    </HBox>
+
+                    <!-- Login Link -->
+                    <HBox alignment="CENTER" spacing="5">
+                        <Label text="Already have an account?" style="-fx-text-fill: #555;"/>
+                        <Hyperlink text="Login here" onAction="#handleLoginLink" style="-fx-text-fill: #3498db; -fx-underline: true;"/>
+                    </HBox>
+                </VBox>
+            </VBox>
+        </ScrollPane>
+    </center>
+</BorderPane>

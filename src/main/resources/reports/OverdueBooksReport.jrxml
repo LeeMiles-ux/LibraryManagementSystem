@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports"
+              name="OverdueBooksReport" pageWidth="595" pageHeight="842"
+              columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20">
+
+    <parameter name="companyName" class="java.lang.String"/>
+    <parameter name="reportDate" class="java.lang.String"/>
+    <parameter name="generatedBy" class="java.lang.String"/>
+
+    <queryString>
+        <![CDATA[SELECT b.borrow_id, u.full_name as user_name, u.email, u.phone,
+                         bk.title as book_title, b.borrow_date, b.due_date,
+                         DATEDIFF(CURDATE(), b.due_date) as days_overdue,
+                         b.fine_amount
+                  FROM borrowing_records b
+                  JOIN users u ON b.user_id = u.user_id
+                  JOIN books bk ON b.book_id = bk.book_id
+                  WHERE b.status = 'BORROWED' AND b.due_date < CURDATE()
+                  ORDER BY b.due_date ASC]]>
+    </queryString>
+
+    <title>
+        <band height="80">
+            <staticText><reportElement x="0" y="20" width="555" height="30"/><textElement textAlignment="Center"><font size="18" isBold="true"/></textElement><text>Library Management System</text></staticText>
+            <staticText><reportElement x="0" y="55" width="555" height="20"/><textElement textAlignment="Center"><font size="14" isBold="true"/></textElement><text>Overdue Books Report</text></staticText>
+        </band>
+    </title>
+
+    <pageHeader>
+        <band height="30">
+            <staticText><reportElement x="0" y="0" width="100" height="20"/><text>Generated On:</text></staticText>
+            <textField><reportElement x="100" y="0" width="200" height="20"/><textFieldExpression><![CDATA[$P{reportDate}]]></textFieldExpression></textField>
+            <staticText><reportElement x="400" y="0" width="80" height="20"/><text>By:</text></staticText>
+            <textField><reportElement x="480" y="0" width="75" height="20"/><textFieldExpression><![CDATA[$P{generatedBy}]]></textFieldExpression></textField>
+        </band>
+    </pageHeader>
+
+    <columnHeader>
+        <band height="30">
+            <staticText><reportElement x="0" y="0" width="40" height="20" backgroundColor="#e74c3c"/><textElement textAlignment="Center"><font isBold="true"/></textElement><text>ID</text></staticText>
+            <staticText><reportElement x="40" y="0" width="100" height="20" backgroundColor="#e74c3c"/><textElement textAlignment="Center"><font isBold="true"/></textElement><text>User</text></staticText>
+            <staticText><reportElement x="140" y="0" width="150" height="20" backgroundColor="#e74c3c"/><textElement textAlignment="Center"><font isBold="true"/></textElement><text>Book</text></staticText>
+            <staticText><reportElement x="290" y="0" width="80" height="20" backgroundColor="#e74c3c"/><textElement textAlignment="Center"><font isBold="true"/></textElement><text>Due Date</text></staticText>
+            <staticText><reportElement x="370" y="0" width="80" height="20" backgroundColor="#e74c3c"/><textElement textAlignment="Center"><font isBold="true"/></textElement><text>Days Overdue</text></staticText>
+            <staticText><reportElement x="450" y="0" width="60" height="20" backgroundColor="#e74c3c"/><textElement textAlignment="Center"><font isBold="true"/></textElement><text>Fine (KES)</text></staticText>
+            <staticText><reportElement x="510" y="0" width="45" height="20" backgroundColor="#e74c3c"/><textElement textAlignment="Center"><font isBold="true"/></textElement><text>Contact</text></staticText>
+        </band>
+    </columnHeader>
+
+    <detail>
+        <band height="20">
+            <textField><reportElement x="0" y="0" width="40" height="20"/><textFieldExpression><![CDATA[$F{borrow_id}]]></textFieldExpression></textField>
+            <textField><reportElement x="40" y="0" width="100" height="20"/><textFieldExpression><![CDATA[$F{user_name}]]></textFieldExpression></textField>
+            <textField><reportElement x="140" y="0" width="150" height="20"/><textFieldExpression><![CDATA[$F{book_title}]]></textFieldExpression></textField>
+            <textField><reportElement x="290" y="0" width="80" height="20"/><textFieldExpression><![CDATA[$F{due_date}.toString()]]></textFieldExpression></textField>
+            <textField><reportElement x="370" y="0" width="80" height="20" textAlignment="Center"/><textFieldExpression><![CDATA[$F{days_overdue} + " days"]]></textFieldExpression></textField>
+            <textField><reportElement x="450" y="0" width="60" height="20" textAlignment="Right"/><textFieldExpression><![CDATA[$F{fine_amount}]]></textFieldExpression></textField>
+            <textField><reportElement x="510" y="0" width="45" height="20"/><textFieldExpression><![CDATA[$F{phone}]]></textFieldExpression></textField>
+        </band>
+    </detail>
+
+    <summary>
+        <band height="30">
+            <staticText><reportElement x="420" y="0" width="135" height="20"/><textElement textAlignment="Right"><font isBold="true"/></textElement><text>Total Overdue: </text></staticText>
+            <textField><reportElement x="420" y="0" width="135" height="20" textAlignment="Right"/><textFieldExpression><![CDATA[$V{REPORT_COUNT}]]></textFieldExpression></textField>
+        </band>
+    </summary>
+
+    <pageFooter>
+        <band height="20">
+            <textField><reportElement x="0" y="0" width="277" height="15"/><textFieldExpression><![CDATA[$P{companyName}]]></textFieldExpression></textField>
+            <textField><reportElement x="277" y="0" width="278" height="15" textAlignment="Right"/><textFieldExpression><![CDATA["Page " + $V{PAGE_NUMBER}]]></textFieldExpression></textField>
+        </band>
+    </pageFooter>
+</jasperReport>
